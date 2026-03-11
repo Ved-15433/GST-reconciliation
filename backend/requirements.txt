@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+neo4j
+python-multipart
+python-dotenv
+scikit-learn
+joblib
+rapidfuzz
+
